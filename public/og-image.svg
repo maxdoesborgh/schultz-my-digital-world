@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#09090B" />
+  <rect x="0" y="550" width="1200" height="80" fill="#B699FF" />
+  <line x1="74" y1="140" x2="1126" y2="140" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+  <text x="74" y="112" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="600" fill="#FFFFFF">MDW // EINDHOVEN • MEIJEL, NL</text>
+  <text x="74" y="340" font-family="Inter, Helvetica, Arial, sans-serif" font-size="86" font-weight="700" fill="#FFFFFF">MY DIGITAL WORLD</text>
+  <text x="74" y="415" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="rgba(255,255,255,0.8)">VISUAL IDENTITY • CREATIVE CODING • MOTION &amp; WEB — MAX DOESBORGH</text>
+  <text x="74" y="600" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#000000">MY DIGITAL WORLD — INFO@MYDIGITALWORLD.NU</text>
+</svg>
